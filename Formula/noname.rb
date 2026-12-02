@@ -1,28 +1,28 @@
 class Noname < Formula
   desc "Calm, beautiful terminal front end for Claude Code"
   homepage "https://github.com/Silvertree2010/noname"
-  version "0.2.35"
+  version "0.2.36"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
       url "https://github.com/Silvertree2010/noname/releases/download/v#{version}/noname-aarch64-apple-darwin.tar.gz"
-      sha256 "22c55c181c670b0d478bad7b8d6ce5cc410f9b8d3caffda21dbc467a1b047707"
+      sha256 "e62e10f84692b9cf4c199a2c131f2a4293af657af4459260fa47d23de35b41e7"
     end
     on_intel do
       url "https://github.com/Silvertree2010/noname/releases/download/v#{version}/noname-x86_64-apple-darwin.tar.gz"
-      sha256 "b08bda3d72d0e65d6031c6890b51a281a27b71a2f6473d4d6f2ff926d0d7ecfc"
+      sha256 "c7da233cdeca7428e46f4fc98ffc1af934b249271bf1a2e53f4c9d414ab6e378"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Silvertree2010/noname/releases/download/v#{version}/noname-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "57b2df41058c63874b07ad3aa86c545aa6f2888055bb5107a5d6439f3077f747"
+      sha256 "84680a2185966cd3f24a88c7640063207f49a5280988649955de812c233b1954"
     end
     on_intel do
       url "https://github.com/Silvertree2010/noname/releases/download/v#{version}/noname-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "dc5cb4d769d932b36a57659c44c9bf90dc02da915357990c7cab95c33a20e0a1"
+      sha256 "76957123d459a83e03de1e270dd8614b3cef7170f46adc88e5d5bef9092a2690"
     end
   end
 
