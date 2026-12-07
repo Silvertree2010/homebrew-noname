@@ -1,28 +1,28 @@
 class Noname < Formula
   desc "Calm, beautiful terminal front end for Claude Code"
   homepage "https://github.com/noname-tools/noname"
-  version "0.2.43"
+  version "0.3.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
       url "https://github.com/noname-tools/noname/releases/download/v#{version}/noname-aarch64-apple-darwin.tar.gz"
-      sha256 "657a568c1741aada9ebbbf567a85df3789912fe3321fbd5e84f2bee86a5b95dc"
+      sha256 "ecab55efd3dd402806d45a37f2dfd625c6c1d80c33f735e0c30b1434d32ac4b8"
     end
     on_intel do
       url "https://github.com/noname-tools/noname/releases/download/v#{version}/noname-x86_64-apple-darwin.tar.gz"
-      sha256 "37e7d10a71deaa55f4d5b9ca1b706b564dfec956791a7a131355c7ed565fc775"
+      sha256 "290ecfee67a6b4616607edac9c42213f3f7d23f73ef21a8f4bb1b25ace2ce19f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/noname-tools/noname/releases/download/v#{version}/noname-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6bb4b636b56b905c98b74eb3bb545b8dd7c434a60a588c58244ed408aba6a257"
+      sha256 "a576bd706bdd3de25d0dd67ab0388b87a8b92477732663fffff46d8a2a08ba67"
     end
     on_intel do
       url "https://github.com/noname-tools/noname/releases/download/v#{version}/noname-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5cc4b662b9e1ac62be385e0fdcffea6d0638b3f83f13f571f1dfff4a0f964798"
+      sha256 "1bbe93f2f930edbf963e77077f5fdf6b95a012ff82dc7ab0bd33fff7b260859a"
     end
   end
 
